@@ -1,0 +1,12 @@
+{
+  "recommendations": [
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "mikestead.dotenv",
+    "bradlc.vscode-tailwindcss",
+    "yoavbls.pretty-ts-errors",
+    "wix.vscode-import-cost",
+    "orta.vscode-jest",
+    "ZixuanChen.vitest-explorer"
+  ]
+}
